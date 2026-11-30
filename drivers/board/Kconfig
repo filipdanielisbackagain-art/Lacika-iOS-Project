@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MIT
+
+menu "Board and SoC drivers"
+
+config LACIKA_BOARD_INFO
+	bool "Boot-provided board information"
+	default y
+	help
+	  Validate board and SoC identity supplied by the boot environment.
+	  This option does not probe hardware registers or assume a device
+	  identity that has not been verified on the target phone.
+
+endmenu
