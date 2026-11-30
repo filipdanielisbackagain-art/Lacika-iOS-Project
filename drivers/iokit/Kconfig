@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MIT
+
+menu "IOKit integration"
+
+config LACIKA_IOKIT_PLATFORM_SERVICE
+	bool "Lacika platform IOKit service"
+	depends on LACIKA_BOARD_INFO
+	default y
+	help
+	  Build the initial IOKit platform-service integration point.
+	  A matching device-tree provider and XNU build integration are still
+	  required before this service can start on hardware.
+
+endmenu
