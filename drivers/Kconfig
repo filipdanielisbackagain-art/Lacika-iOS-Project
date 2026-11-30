@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: MIT
+#
+# Lacika driver configuration.
+# This is a Kconfig description; it is not wired into the XNU build yet.
+
+menu "Lacika drivers"
+
+config LACIKA_DRIVERS
+	bool "Enable Lacika driver framework"
+	default y
+	help
+	  Enable the Lacika driver framework and its platform components.
+
+if LACIKA_DRIVERS
+
+source "drivers/board/Kconfig"
+source "drivers/iokit/Kconfig"
+
+endif
+
+endmenu
