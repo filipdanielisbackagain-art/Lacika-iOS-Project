@@ -13,7 +13,7 @@ Lacika is an operating-system research project examining what it would take to b
 ## Current assessment
 
 - **Documented:** Apple publishes XNU source and describes it as a Mach/BSD hybrid with IOKit; XNU has ARM64 source. Qualcomm documents the Snapdragon 732G and Adreno 618.
-- **Demonstrated elsewhere:** HakiOS publicly reports Darwin 26/27 work on other Qualcomm devices and QEMU. These are upstream project reports, not tests of Lacika or XT2135-2. See [feasibility](docs/FEASIBILITY-STUDY.md).
+- **Demonstrated elsewhere:** HakiOS publicly reports Darwin 26/27 work on other Qualcomm devices and QEMU. These are upstream project reports, not tests of Lacika or XT2135-2. See [feasibility](docs/FEASIBILITY-STUDY.md) and the [HakiOS reference architecture](research/related-projects/hakios-reference-architecture.md).
 - **Unknown here:** bootloader behavior on this exact SKU, usable XNU platform support, every hardware driver, and whether required iOS 26 userspace components can run with acceptable fidelity.
 - **Not a goal:** an iOS-style launcher, themed Android ROM, fake app set, or fabricated boot image/report.
 
@@ -28,6 +28,7 @@ Lacika is an operating-system research project examining what it would take to b
 - [XNU internals](research/darwin/xnu-internals.md)
 - [ARM64 platform requirements](research/darwin/arm64-platform-requirements.md)
 - [iOS 26 platform boundaries](research/darwin/ios-26-platform-boundaries.md)
+- [HakiOS reference architecture](research/related-projects/hakios-reference-architecture.md)
 - [Darwin on Qualcomm compatibility notes](research/compatibility/darwin-on-qualcomm.md)
 - [Roadmap](ROADMAP.md)
 - [Contributing](CONTRIBUTING.md)
@@ -48,7 +49,7 @@ See the [compatibility matrix](architecture/COMPATIBILITY-MATRIX.md) for the com
 
 ## Repository map
 
-`docs/` explains platform architecture, security, boot, drivers, and feasibility. `device/motorola/moto-g60/` records facts and questions for this exact target. `research/` contains primary-source notes, architecture studies, experiments, and logs by topic. `architecture/` tracks system boundaries and compatibility. `scripts/` and `tests/` document future tooling and verification; no flashing or boot-image fabrication scripts are included.
+`docs/` explains platform architecture, security, boot, drivers, and feasibility. `device/motorola/moto-g60/` records facts and questions for this exact target. `research/` contains primary-source notes, architecture studies, related-project analysis, experiments, and logs by topic. `architecture/` tracks system boundaries and compatibility. `scripts/` and `tests/` document future tooling and verification; no flashing or boot-image fabrication scripts are included.
 
 ## Scope and safety
 
