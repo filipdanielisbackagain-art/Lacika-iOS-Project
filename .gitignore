@@ -1,0 +1,22 @@
+# Local build and experiment output
+build/
+out/
+artifacts/
+*.img
+*.bin
+*.ipsw
+*.dSYM/
+*.log
+*.dmp
+
+# Tooling and editor state
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Local device captures may contain identifiers or proprietary firmware
+local-captures/
+private-firmware/
