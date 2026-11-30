@@ -23,6 +23,12 @@ Lacika is an operating-system research project examining what it would take to b
 - [Feasibility study](docs/FEASIBILITY-STUDY.md)
 - [Device profile](device/motorola/moto-g60/README.md)
 - [Architecture overview](architecture/OVERVIEW.md)
+- [Darwin research index](research/darwin/README.md)
+- [Darwin architecture](research/darwin/darwin-architecture.md)
+- [XNU internals](research/darwin/xnu-internals.md)
+- [ARM64 platform requirements](research/darwin/arm64-platform-requirements.md)
+- [iOS 26 platform boundaries](research/darwin/ios-26-platform-boundaries.md)
+- [Darwin on Qualcomm compatibility notes](research/compatibility/darwin-on-qualcomm.md)
 - [Roadmap](ROADMAP.md)
 - [Contributing](CONTRIBUTING.md)
 - [License and proprietary-material notice](LICENSE-NOTICE.md)
@@ -42,7 +48,7 @@ See the [compatibility matrix](architecture/COMPATIBILITY-MATRIX.md) for the com
 
 ## Repository map
 
-`docs/` explains platform architecture, security, boot, drivers, and feasibility. `device/motorola/moto-g60/` records facts and questions for this exact target. `research/` is reserved for primary-source notes, experiments, and logs by topic. `architecture/` tracks system boundaries and compatibility. `scripts/` and `tests/` document future tooling and verification; no flashing or boot-image fabrication scripts are included.
+`docs/` explains platform architecture, security, boot, drivers, and feasibility. `device/motorola/moto-g60/` records facts and questions for this exact target. `research/` contains primary-source notes, architecture studies, experiments, and logs by topic. `architecture/` tracks system boundaries and compatibility. `scripts/` and `tests/` document future tooling and verification; no flashing or boot-image fabrication scripts are included.
 
 ## Scope and safety
 
