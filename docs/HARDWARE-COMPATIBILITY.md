@@ -23,3 +23,8 @@ Start with low-risk observability: stock device tree, boot logs, sysfs, kernel s
 - [Motorola XT2135-2 Declaration of Conformity](https://en-us.support.motorola.com/ci/fattach/get/79315385/1664922506/redirect/1/filename/XT2135-2_Moto%2BG60%2BVision%2BMC38C%2BRED%2BDoC.pdf)
 - [Motorola kernel-msm source](https://github.com/MotorolaMobilityLLC/kernel-msm)
 - [AOSP device tree/boot documentation](https://source.android.com/docs/core/architecture/bootloader/dtb-images)
+
+## User-provided ADB evidence and limits
+
+The owner supplied ADB observations of hardware `qcom`, board platform `sm6150`, SoC model `SM7150`, and SoC manufacturer `QTI`. The values are recorded as device reports, not as verified chip identities or board-level specifications. The existing Qualcomm specification claim identifies Snapdragon 732G / `SM7150-AC`; the reported `sm6150` and `SM7150` strings do not match one another or fully reconcile with that claim. The discrepancy remains open and unexplained. No specific module, register map, interrupt, driver, or physical hardware function can be inferred from these strings alone.
+

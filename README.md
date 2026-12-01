@@ -55,6 +55,13 @@ See the [compatibility matrix](architecture/COMPATIBILITY-MATRIX.md) for the com
 
 This is not affiliated with Apple, Motorola, or Qualcomm. Do not redistribute Apple firmware, proprietary binaries, private keys, or vendor firmware. Do not test boot experiments on a primary device. Preserve the stock boot path and recoverability; document exact commands, hashes, device variant, and outcomes before any hardware claim. See [development rules](CONTRIBUTING.md).
 
+## User-provided Moto G60 ADB observations
+
+The owner supplied read-only ADB results from a Moto G60 reporting the community codename `hanoip`, `ro.product.vendor.device=hanoip`, `ro.boot.hardware=qcom`, board platform `sm6150`, SoC model `SM7150`, SoC manufacturer `QTI`, bootloader string `MBM-3.0-hanoip_retail-9522caba9cf-231027`, boot device `1d84000.ufshc`, Verified Boot state `green`, `ro.boot.flash.locked=1`, Android 12, and SDK 31. The capture date, raw transcript, build fingerprint, and independently confirmed exact SKU were not supplied here. These are device-reported observations, not independently re-run tests or a complete hardware specification. `green` is the reported Verified Boot property; `flash.locked=1` means Android reports a locked bootloader. The project’s documented SoC claim `SM7150-AC` remains distinct from the ADB SoC model `SM7150`; the `sm6150` board-platform string is also recorded as reported. Their relationship is unresolved; no explanation is inferred. The boot-slot suffix had no visible value. A malformed SDK-property attempt and the `/proc/cpuinfo` shell syntax error are not hardware evidence.
+
+These observations do not establish boot-image acceptance, an alternative boot path, a working XNU/Darwin port, or any physical driver functionality.
+
+
 ## Sources and freshness
 
 Primary references are linked in the relevant documents. Claims made by HakiOS are attributed as HakiOS project reports and are not independently reproduced by Lacika. Information last reviewed **2026-11-30**; device software variants and upstream project status may change.

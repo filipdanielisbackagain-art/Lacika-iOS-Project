@@ -26,3 +26,8 @@ Use exact-branch Motorola kernel and device-tree sources when available, matchin
 - [Motorola kernel WLAN/device-tree repositories](https://github.com/MotorolaMobilityLLC)
 - [Qualcomm Snapdragon 732G product brief](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/qualcomm-snapdragon-732g-mobile-platform-product-brief.pdf)
 - [HakiOS SM7325 device repository (different SoC/device)](https://github.com/oosexgang/hakios-sm7325)
+
+## Device audit evidence boundary
+
+User-provided ADB results report `qcom` hardware, board platform `sm6150`, SoC model `SM7150`, SoC manufacturer `QTI`, and boot device `1d84000.ufshc`. They do not identify the display, touch, GPU revision, Wi-Fi/BT module, audio codec, camera sensors, sensor hub, storage part, bus addresses, IRQs, or usable XNU drivers. The board-platform/SoC-model difference and the existing `SM7150-AC` product claim remain unresolved. No experimental driver has been tested on this physical hardware.
+

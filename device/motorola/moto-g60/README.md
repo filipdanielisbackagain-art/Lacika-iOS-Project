@@ -23,4 +23,11 @@ This directory concerns the exact XT2135-2 variant, often marketed as moto g60 v
 
 ## Audit log
 
-No hardware audit has been performed by this project. A future audit should record the physical model label, `ro.boot.hardware.sku`, build fingerprint, bootloader state, exact region/channel, and hashes of read-only captures. Exclude proprietary firmware and identifying data from Git.
+The project has not independently run a hardware audit. The owner supplied read-only ADB observations, recorded below and in the device-specific documents. Capture date, raw transcript, exact model property, fingerprint, region/channel, partition metadata, and hashes remain unavailable. No proprietary firmware or personal identifiers have been added.
+
+## User-provided ADB observations (not independently re-run)
+
+The owner reports ADB values: device and vendor-device codename `hanoip`; hardware and boot hardware `qcom`; board platform `sm6150`; SoC model `SM7150`; SoC manufacturer `QTI`; bootloader string `MBM-3.0-hanoip_retail-9522caba9cf-231027`; boot device `1d84000.ufshc`; Verified Boot state `green`; `ro.boot.flash.locked=1`; Android 12 / SDK 31. The slot-suffix property returned no visible value. Capture date, raw transcript, fingerprint, and an ADB-reported exact model value were not supplied. `XT2135-2` remains the project target designation, not a result in the supplied property list.
+
+The `sm6150` board-platform report and `SM7150` SoC-model report differ from each other and from the existing Qualcomm-based project claim `SM7150-AC`. Keep all three as separate evidence labels; their relationship has not been established here. `green` is the device-reported Verified Boot state, not a project validation. `ro.boot.flash.locked=1` reports locked state through Android; no Fastboot confirmation was supplied. The failed `/proc/cpuinfo` shell command produced no hardware result.
+

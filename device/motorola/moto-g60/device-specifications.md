@@ -19,6 +19,31 @@
 
 Qualcomm product briefs describe capabilities of the platform family, not necessarily every feature implemented, enabled, or licensed in one phone. Product listing sites may combine sibling SKU specifications; do not treat them as primary evidence for this exact unit. The user-provided value “Original operating system: Android 12” is corrected here: Android 12 is documented as a Moto G60 upgrade; launch OS is Android 11.
 
+
+## User-provided read-only ADB observations
+
+**Evidence source:** values supplied by the owner as results collected directly from the Moto G60 using ADB. The project did not re-run the capture. Capture timestamp, raw output, build fingerprint, and exact ADB model value were not supplied.
+
+| ADB observation | Reported value | Scope |
+|---|---|---|
+| Device codename | `hanoip` | Device-reported |
+| `ro.product.vendor.device` | `hanoip` | Device-reported |
+| Hardware / `ro.boot.hardware` | `qcom` | Device-reported |
+| Board platform | `sm6150` | Device-reported |
+| SoC model | `SM7150` | Device-reported; property key was not included in the supplied notes |
+| SoC manufacturer | `QTI` | Device-reported; property key was not included in the supplied notes |
+| Bootloader version | `MBM-3.0-hanoip_retail-9522caba9cf-231027` | Device-reported |
+| Boot device | `1d84000.ufshc` | Device-reported |
+| Verified Boot state | `green` | Device-reported state only |
+| `ro.boot.flash.locked` | `1` | Android reports the bootloader as locked |
+| Android version / SDK | `12` / `31` | Device-reported |
+| `ro.boot.slot_suffix` | No visible value | Slot arrangement/current slot remain unknown |
+
+The ADB `sm6150` board-platform value, ADB `SM7150` SoC-model value, and existing Qualcomm product-specification claim `SM7150-AC` are kept separate. Their relationship is unresolved; no explanation is inferred. One SDK attempt used an extra `_b` and returned no result; the corrected `ro.build.version.sdk` returned `31`. An earlier `/proc/cpuinfo` attempt failed with a shell syntax error and is not evidence.
+
+These observations supplement but do not replace the manufacturer and Qualcomm references below. They do not prove an exact regional SKU, partition map, bootloader Fastboot state, XNU support, or driver operation.
+
+
 ## Sources
 
 - [Motorola XT2135-2 Declaration of Conformity](https://en-us.support.motorola.com/ci/fattach/get/79315385/1664922506/redirect/1/filename/XT2135-2_Moto%2BG60%2BVision%2BMC38C%2BRED%2BDoC.pdf)

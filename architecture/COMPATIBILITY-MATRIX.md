@@ -20,3 +20,8 @@ Status vocabulary: **Unknown**, **Under investigation**, **Potentially compatibl
 | Full, unmodified iOS 26 port | Unknown | No evidence here establishes a working or Apple-secure iOS installation on this device; see the feasibility assessment. |
 
 External HakiOS reports of Darwin 26/27 on other hardware are relevant precedent but do not change any XT2135-2 row to verified. Update this table only with linked evidence and exact test metadata. Device-specific detail is in [Moto G60 status](../device/motorola/moto-g60/compatibility-status.md).
+
+## User-provided device audit (not project-run)
+
+ADB observations supplied by the owner report Android 12 / SDK 31, Verified Boot state `green`, and `ro.boot.flash.locked=1` (Android reports a locked bootloader). The slot-suffix property returned no visible value. These reports do not establish Fastboot confirmation, image acceptance, a boot route for XNU, or a physical compatibility test. No row above is marked experimentally verified by this evidence.
+

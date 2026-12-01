@@ -28,3 +28,10 @@ On an authorized lab unit, identify the SKU and software channel; record Android
 - [Qualcomm Snapdragon 732G platform details](https://www.qualcomm.com/smartphones/products/7-series/snapdragon-732g-mobile-platform)
 - [Android device tree / boot image documentation](https://source.android.com/docs/core/architecture/bootloader/dtb-images)
 - [Motorola device tree community source (hanoip; not OEM certification)](https://github.com/motorola-sm6150-devs/device_motorola_hanoip)
+
+## User-provided ADB audit observations
+
+The owner supplied direct ADB results reporting `ro.boot.hardware=qcom`, board platform `sm6150`, SoC model `SM7150`, and SoC manufacturer `QTI`; the device and vendor-device codename were `hanoip`. The capture was not independently re-run by this project. These strings do not identify the exact board revision, component part numbers, bus addresses, IRQs, memory map, or drivers. Preserve the difference between board platform `sm6150`, reported SoC model `SM7150`, and the existing product-specification claim `SM7150-AC`; their relationship remains unresolved.
+
+The reported boot device `1d84000.ufshc` is an Android boot-device identifier only; no storage part, partition map, sizes, or image content was collected in the supplied results. The `/proc/cpuinfo` attempt failed due to shell syntax and contributes no CPU-feature evidence.
+

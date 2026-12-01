@@ -32,3 +32,10 @@ No boot image has been built or tested by this project. The repository intention
 - [Android DTB images](https://source.android.com/docs/core/architecture/bootloader/dtb-images)
 - [Motorola XT2135-2 Declaration of Conformity](https://en-us.support.motorola.com/ci/fattach/get/79315385/1664922506/redirect/1/filename/XT2135-2_Moto%2BG60%2BVision%2BMC38C%2BRED%2BDoC.pdf)
 - [Motorola kernel source organization](https://github.com/MotorolaMobilityLLC/kernel-msm)
+
+## User-provided ADB observations
+
+The owner reports that ADB read-only queries on the target returned Android 12 / SDK 31, device and vendor-device codename `hanoip`, hardware `qcom`, board platform `sm6150`, SoC model `SM7150`, SoC manufacturer `QTI`, bootloader string `MBM-3.0-hanoip_retail-9522caba9cf-231027`, boot device `1d84000.ufshc`, Verified Boot state `green`, and `ro.boot.flash.locked=1`. `ro.boot.slot_suffix` returned no visible value. The capture timestamp, raw transcript, exact model property, build fingerprint, and partition metadata were not supplied.
+
+`green` is the device-reported Verified Boot state, while `ro.boot.flash.locked=1` indicates Android reports the bootloader locked. These values do not verify Fastboot behavior, unlock eligibility, image acceptance, AVB details, partition layout, or a safe recovery path. The board platform `sm6150`, SoC model `SM7150`, and existing project platform claim `SM7150-AC` are not reconciled; no explanation is assumed. The malformed SDK attempt and failed `/proc/cpuinfo` shell command are excluded as evidence. This does not show that the device can boot XNU, Darwin, or iOS.
+
